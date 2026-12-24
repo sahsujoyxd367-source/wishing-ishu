@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101b24">
+<title>A Little Christmas Magic for Ishu ✨</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap');
+:root{--cream:#fff8ed;--gold:#f6d58b;--red:#b94b55;--green:#7eaa91}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 50% 0%,#263c45 0%,#14232d 48%,#0d1821 100%);color:var(--cream);font-family:'DM Sans',sans-serif;min-height:100vh;overflow-x:hidden}
+#snow{position:fixed;inset:0;pointer-events:none;z-index:5}
+.snowflake{position:absolute;top:-15px;color:#fff;opacity:.8;animation:fall linear infinite;text-shadow:0 0 8px #fff}
+@keyframes fall{to{transform:translateY(110vh) translateX(35px);opacity:.15}}
+.glow{position:fixed;width:340px;height:340px;border-radius:50%;filter:blur(90px);opacity:.14;pointer-events:none}
+.glow.one{background:#d74f62;top:12%;left:-180px}.glow.two{background:#e9bd70;right:-180px;bottom:8%}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px clamp(20px,6vw,80px);position:relative;z-index:2}
+.brand{letter-spacing:.18em;font-size:11px;color:#e8d6b8;text-transform:uppercase}
+.nav-note{font-size:12px;color:#c6d0ca}
+main{max-width:1000px;margin:auto;padding:38px 22px 80px;position:relative;z-index:1;text-align:center}
+.eyebrow{color:var(--gold);letter-spacing:.24em;text-transform:uppercase;font-size:11px;font-weight:700}
+h1{font-family:'Playfair Display',serif;font-size:clamp(48px,9vw,92px);line-height:1.02;font-weight:500;margin:20px 0 12px}
+h1 span{color:#f2c9a5;font-style:italic}
+.subtitle{max-width:560px;margin:0 auto;color:#d0d8d2;line-height:1.8;font-size:15px}
+.scene{height:330px;display:flex;align-items:center;justify-content:center;position:relative;margin:20px auto 12px;max-width:620px}
+.moon{position:absolute;right:15%;top:22px;width:70px;height:70px;border-radius:50%;background:#f6e6bd;box-shadow:0 0 35px #f6e6bd66}
+.tree{position:relative;width:190px;height:260px;margin-top:45px;filter:drop-shadow(0 12px 18px #0005)}
+.layer{position:absolute;left:50%;transform:translateX(-50%);width:0;height:0;border-left:90px solid transparent;border-right:90px solid transparent;border-bottom:110px solid #477b68}
+.layer.l2{top:48px;border-left-width:75px;border-right-width:75px;border-bottom-width:100px;border-bottom-color:#3e705f}
+.layer.l3{top:94px;border-left-width:58px;border-right-width:58px;border-bottom-width:90px;border-bottom-color:#315d50}
+.trunk{position:absolute;bottom:0;left:81px;width:28px;height:48px;background:#805b42;border-radius:4px}
+.star{position:absolute;top:-3px;left:82px;color:#f8d98e;font-size:33px;text-shadow:0 0 18px #ffe5a1;animation:twinkle 2s ease-in-out infinite}
+@keyframes twinkle{50%{transform:scale(1.18) rotate(12deg);text-shadow:0 0 30px #ffe5a1}}
+.ornament{position:absolute;width:12px;height:12px;border-radius:50%;box-shadow:0 0 12px currentColor}
+.o1{top:80px;left:53px;color:#f2c27d;background:currentColor}.o2{top:125px;left:113px;color:#d87578;background:currentColor}.o3{top:170px;left:65px;color:#f2c27d;background:currentColor}.o4{top:195px;left:125px;color:#d87578;background:currentColor}.o5{top:110px;left:145px;color:#f2c27d;background:currentColor}
+.ground{position:absolute;bottom:18px;width:90%;height:25px;border-radius:50%;background:#dce9e5;filter:blur(2px);opacity:.13}
+.tiny{position:absolute;font-size:20px;animation:float 4s ease-in-out infinite}.t1{left:15%;top:45%}.t2{right:15%;top:58%;animation-delay:1s}.t3{left:23%;top:18%;animation-delay:2s}
+@keyframes float{50%{transform:translateY(-12px) rotate(8deg)}}
+.card{max-width:680px;margin:0 auto;background:linear-gradient(145deg,#fff9ef,#f6eadb);color:#283a39;border:1px solid #f4dfbb;border-radius:24px;padding:clamp(24px,5vw,44px);box-shadow:0 24px 70px #0005;position:relative}
+.card:before{content:"";position:absolute;inset:9px;border:1px solid #d8c6a9;border-radius:17px;pointer-events:none}
+.card .small{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#9b7560;font-weight:700}
+.card h2{font:500 clamp(29px,5vw,42px) 'Playfair Display',serif;margin:12px 0;color:#29433d}
+.card p{font-size:14px;line-height:1.95;color:#56615a;max-width:510px;margin:0 auto}
+button{font:600 13px 'DM Sans',sans-serif;cursor:pointer;border:0;border-radius:999px;padding:15px 23px;transition:.25s}
+.primary{margin-top:25px;background:#29483e;color:#fff8ed;box-shadow:0 8px 20px #29483e33}
+.primary:hover{transform:translateY(-3px);background:#376453}
+.letter{max-height:0;overflow:hidden;transition:max-height 1s ease,margin .5s ease}
+.letter.open{max-height:620px;margin-top:25px}
+.letter-inner{border-top:1px solid #ddcbb1;padding-top:22px}
+.letter-inner p{font-family:'Playfair Display',serif;font-size:17px;line-height:1.9;color:#48574f}
+.signature{font-family:'Playfair Display',serif;font-style:italic;color:#a15d5b!important;font-size:21px!important;margin-top:14px!important}
+.wish{margin:70px auto 0;max-width:620px}
+.wish h3{font:500 31px 'Playfair Display',serif;margin-bottom:12px}
+.wish p{color:#c8d3ce;font-size:14px;line-height:1.8}
+.wish-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:25px}
+.wish-item{border:1px solid #ffffff20;background:#ffffff09;border-radius:16px;padding:18px 10px;color:#e8e6d8;font-size:12px;line-height:1.6}
+.wish-item b{display:block;font-size:22px;margin-bottom:7px}
+footer{margin-top:70px;color:#8fa29a;font-size:11px;letter-spacing:.08em}
+#gift{position:fixed;inset:0;background:#09141deF;z-index:10;display:none;align-items:center;justify-content:center;padding:20px}
+#gift.show{display:flex}
+.giftbox{max-width:430px;text-align:center;background:#fff8ed;color:#31453d;border-radius:24px;padding:38px 28px;box-shadow:0 25px 80px #0008;animation:pop .4s ease}
+@keyframes pop{from{transform:scale(.8);opacity:0}to{transform:scale(1);opacity:1}}
+.giftbox .big{font-size:54px}.giftbox h2{font:500 34px 'Playfair Display',serif;margin:12px 0}
+.giftbox p{font-size:14px;line-height:1.8;color:#5c6860}
+.close{background:#29483e;color:white;margin-top:14px}
+@media(max-width:560px){nav{padding:18px}.nav-note{display:none}.scene{height:285px}.tree{transform:scale(.88)}.wish-grid{grid-template-columns:1fr}.wish-item{padding:14px}.tiny.t1{left:5%}.tiny.t2{right:5%}}
+</style>
+</head>
+<body>
+<div class="glow one"></div><div class="glow two"></div><div id="snow"></div>
+<nav><div class="brand">✦ A little winter wonder</div><div class="nav-note">Made with a little extra warmth ♡</div></nav>
+<main>
+  <div class="eyebrow">December 25 · A little Christmas surprise</div>
+  <h1>For you, <span>Ishu.</span></h1>
+  <p class="subtitle">Some people make ordinary days feel a little more magical. This tiny corner of the internet is just a little reminder of that. ✨</p>
+  <div class="scene" aria-label="A glowing Christmas tree under the winter moon">
+    <div class="moon"></div><div class="ground"></div><div class="tiny t1">❄</div><div class="tiny t2">✧</div><div class="tiny t3">❄</div>
+    <div class="tree"><div class="star">✦</div><div class="layer"></div><div class="layer l2"></div><div class="layer l3"></div><div class="trunk"></div><i class="ornament o1"></i><i class="ornament o2"></i><i class="ornament o3"></i><i class="ornament o4"></i><i class="ornament o5"></i></div>
+  </div>
+  <section class="card">
+    <div class="small">A little note, wrapped in snow</div>
+    <h2>Merry Christmas, Ishu ♡</h2>
+    <p>I hope today brings you the kind of happiness that stays long after the decorations come down — warm moments, silly smiles, and a hundred little reasons to feel special.</p>
+    <button class="primary" id="openLetter" type="button">Open your little letter ✉</button>
+    <div class="letter" id="letter">
+      <div class="letter-inner">
+        <p>Hey Ishu,</p>
+        <p>I wanted to make you something a little different this Christmas. Not a grand gift, not a big confession — just a small, happy surprise made with genuine affection.</p>
+        <p>You have a way of making someone smile without even trying. I don't know what the future holds, and I don't expect anything in return. I just wanted you to know that someone is quietly wishing you the loveliest things.</p>
+        <p>May your days be soft, your dreams be bright, and may life surprise you in all the best ways. Keep being your wonderful self.</p>
+        <p class="signature">With a little Christmas warmth ♡</p>
+      </div>
+    </div>
+  </section>
+  <section class="wish">
+    <div class="eyebrow">Three little wishes for you</div>
+    <h3>May your Christmas feel like magic.</h3>
+    <p>Tap the little gift below for one more tiny surprise.</p>
+    <div class="wish-grid">
+      <div class="wish-item"><b>☁️</b>Peace in your heart<br>and calm in your days.</div>
+      <div class="wish-item"><b>⭐</b>Dreams that come true<br>one by one.</div>
+      <div class="wish-item"><b>🎀</b>Unexpected joy<br>in the smallest things.</div>
+    </div>
+    <button class="primary" id="giftButton" type="button">A tiny gift for you 🎁</button>
+  </section>
+  <footer>MADE WITH CARE · DECEMBER 25 · JUST FOR ISHU</footer>
+</main>
+<div id="gift" role="dialog" aria-modal="true" aria-labelledby="giftTitle">
+  <div class="giftbox"><div class="big">🎄💌✨</div><h2 id="giftTitle">One last little wish</h2><p>I hope you never forget how lovely it is to be you. May this Christmas be gentle with your heart and full of reasons to smile. You deserve good things, Ishu. Always. ♡</p><button class="close" id="closeGift" type="button">Keep this smile ♡</button></div>
+</div>
+<script>
+const snow=document.getElementById('snow');
+for(let i=0;i<42;i++){const s=document.createElement('span');s.className='snowflake';s.textContent=Math.random()>.5?'❄':'·';s.style.left=Math.random()*100+'%';s.style.fontSize=(8+Math.random()*12)+'px';s.style.animationDuration=(7+Math.random()*12)+'s';s.style.animationDelay=(-Math.random()*18)+'s';snow.appendChild(s)}
+document.getElementById('openLetter').addEventListener('click',function(){const l=document.getElementById('letter');l.classList.toggle('open');this.textContent=l.classList.contains('open')?'Fold the letter ♡':'Open your little letter ✉'});
+const gift=document.getElementById('gift');
+document.getElementById('giftButton').addEventListener('click',()=>gift.classList.add('show'));
+document.getElementById('closeGift').addEventListener('click',()=>gift.classList.remove('show'));
+gift.addEventListener('click',e=>{if(e.target===gift)gift.classList.remove('show')});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')gift.classList.remove('show')});
+</script>
+</body>
+</html>
